@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        .box{
+            border: 10px solid;
+
+            /* height: 1500px; */
+            width: 800px;
+
+            position: relative;
+        }
+        .minibox{
+            border: 2px solid red;
+            height: 150px;
+            width: 150px;
+            font-size: 2rem;
+            text-align: center;
+            align-content: center;
+        }
+        #static{
+            margin-top: 150px;
+            position: static;
+        }
+        #relative{
+            position: relative;
+            /* top: 200px; */
+            /* bottom: 0px; */
+            background-color: greenyellow;
+        }
+
+        #absolute{
+            position: absolute;
+            bottom: 0;
+            right: 0;
+        }
+        #fixed{
+            position: fixed;
+            background-color: lightsalmon;
+            bottom: 0;
+            /* top: 0; */
+        }
+        #sticky{
+            position: sticky;
+            top: 0;
+            background-color: blueviolet;
+            width: 100%;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- <div class="box">
+        <div class="minibox" id="static">static</div>
+        <div class="minibox" id="absolute">absolute</div>
+        <div class="minibox" id="relative">relative</div>
+        <div class="minibox" id="fixed">fixed</div>
+    </div> -->
+    <div class="minibox" id="sticky">sticky</div>
+
+    <p>
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati, eius inventore mollitia voluptatum vitae at quisquam, voluptate asperiores odio modi, illo fuga ratione. Aperiam tempora doloribus nisi debitis cumque? Dolore!
+    </p>
+    
+</body>
+</html>
