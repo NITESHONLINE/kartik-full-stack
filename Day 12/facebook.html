@@ -5,62 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <style>
-        *{
-            margin: 0;
-        }
-        a{
-            text-decoration: none;
-            color: black;
-        }
-        header{
-            height: 70px;
-            position: sticky;
-            top: 0;
-            background-color: gray;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            border: 2px solid gray;
-        }
-        ul{
-            display: flex;
-            list-style: none;
-        /* background-color: green; */
-        gap: 1rem;
-        }
+    <!-- local css link  -->
+    <link rel="stylesheet" href="styles.css">
 
-        .container{
-            display: flex;
-        }
+    <!-- font awesome cdn  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
 
-        .left{
-            width: 20%;
-            background-color: lightgreen;
-            height: calc(100vh - 70px);
-            position: sticky;
-            top: 70px;
-        }
-        .post{
-            background-color: brown;
-            width: 60%;
-        }
-        .right{
-            background-color: yellowgreen;
-            height: calc(100vh - 70px);
-            width: 20%;
-             position: sticky;
-            top: 70px;
-        }
-
-
-
-    </style>
 </head>
 
 <body>
 
     <header>
+        <div>
+
+        </div>
+
         <nav>
             <ul>
                 <li><a href="">Home</a></li>
@@ -74,86 +35,287 @@
     <main>
         <div class="container">
             <!-- left sidebar  -->
-            <aside class="left"></aside>
+            <aside class="left">
+                <div class="info">
+                    <img class="avatar"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                        width="50px" alt="">
+                    <span>
+                        Anmol Kc
+                    </span>
+                </div>
+                <div class="info">
+                    <img class="avatar"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                        width="50px" alt="">
+                    <span>Friends</span>
+                </div>
+                <div class="info">
+                    <img class="avatar"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                        width="50px" alt="">
+                    <span>Memories</span>
+                </div>
+                <div class="info">
+                    <img class="avatar"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                        width="50px" alt="">
+                    <span>Saved</span>
+                </div>
+                <div class="info">
+                    <img class="avatar"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                        width="50px" alt="">
+                    <span>Grops</span>
+                </div>
+                <div class="info">
+                    <img class="avatar"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                        width="50px" alt="">
+                    <span>Video</span>
+                </div>
+                <div class="info">
+                    <img class="avatar"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                        width="50px" alt="">
+                    <span>Marketplace</span>
+                </div>
+                <div class="info">
+                    <img class="avatar"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                        width="50px" alt="">
+                    <span>Events</span>
+                </div> 
+
+            </aside>
 
             <!-- post  -->
-            <section class="post">
+            <section class="feed">
 
-                <p>
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id aut perferendis suscipit accusantium vero ipsa sapiente harum ut culpa recusandae reiciendis molestias, maiores nihil explicabo officiis eum obcaecati commodi omnis?
-                </p>
+                <div class="single_Post">
+
+                    <div class="info">
+                        <img class="avatar"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                            width="50px" alt="">
+                        <div>
+                            <h3>The New York Times</h3>
+                            <span>5h</span>
+                        </div>
+                    </div>
+
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Natus mollitia iure ipsam, cum enim
+                        maxime ullam reprehenderit rerum amet autem quasi, repellat officiis reiciendis! Illo unde quia
+                        quod fugit mollitia.</p>
+                    <img class="feed_img"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa6UDUDpI1K04LRYbaqqyUjOmER-pztjEjq8jzdxc8dshLwcJsqouxseGk&s=10"
+                        alt="avatar">
+                    <ul class="inter">
+                        <li><a href=""><i class="fa-regular fa-thumbs-up"></i>Like</a></li>
+                        <li><a href=""><i class="fa-solid fa-comment"></i>Comment</a></li>
+                        <li><a href=""><i class="fa-solid fa-share"></i>Share</a></li>
+                    </ul>
+                </div>
+                <div class="single_Post">
+
+                    <div class="info">
+                        <img class="avatar"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                            width="50px" alt="">
+                        <div>
+                            <h3>The New York Times</h3>
+                            <span>5h</span>
+                        </div>
+                    </div>
+
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Natus mollitia iure ipsam, cum enim
+                        maxime ullam reprehenderit rerum amet autem quasi, repellat officiis reiciendis! Illo unde quia
+                        quod fugit mollitia.</p>
+                    <img class="feed_img"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa6UDUDpI1K04LRYbaqqyUjOmER-pztjEjq8jzdxc8dshLwcJsqouxseGk&s=10"
+                        alt="avatar">
+                    <ul class="inter">
+                        <li><a href=""><i class="fa-regular fa-thumbs-up"></i>Like</a></li>
+                        <li><a href=""><i class="fa-solid fa-comment"></i>Comment</a></li>
+                        <li><a href=""><i class="fa-solid fa-share"></i>Share</a></li>
+                    </ul>
+                </div>
+                <div class="single_Post">
+
+                    <div class="info">
+                        <img class="avatar"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                            width="50px" alt="">
+                        <div>
+                            <h3>The New York Times</h3>
+                            <span>5h</span>
+                        </div>
+                    </div>
+
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Natus mollitia iure ipsam, cum enim
+                        maxime ullam reprehenderit rerum amet autem quasi, repellat officiis reiciendis! Illo unde quia
+                        quod fugit mollitia.</p>
+                    <img class="feed_img"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa6UDUDpI1K04LRYbaqqyUjOmER-pztjEjq8jzdxc8dshLwcJsqouxseGk&s=10"
+                        alt="avatar">
+                    <ul class="inter">
+                        <li><a href=""><i class="fa-regular fa-thumbs-up"></i>Like</a></li>
+                        <li><a href=""><i class="fa-solid fa-comment"></i>Comment</a></li>
+                        <li><a href=""><i class="fa-solid fa-share"></i>Share</a></li>
+                    </ul>
+                </div>
+                <div class="single_Post">
+
+                    <div class="info">
+                        <img class="avatar"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                            width="50px" alt="">
+                        <div>
+                            <h3>The New York Times</h3>
+                            <span>5h</span>
+                        </div>
+                    </div>
+
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Natus mollitia iure ipsam, cum enim
+                        maxime ullam reprehenderit rerum amet autem quasi, repellat officiis reiciendis! Illo unde quia
+                        quod fugit mollitia.</p>
+                    <img class="feed_img"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa6UDUDpI1K04LRYbaqqyUjOmER-pztjEjq8jzdxc8dshLwcJsqouxseGk&s=10"
+                        alt="avatar">
+                    <ul class="inter">
+                        <li><a href=""><i class="fa-regular fa-thumbs-up"></i>Like</a></li>
+                        <li><a href=""><i class="fa-solid fa-comment"></i>Comment</a></li>
+                        <li><a href=""><i class="fa-solid fa-share"></i>Share</a></li>
+                    </ul>
+                </div>
+                <div class="single_Post">
+
+                    <div class="info">
+                        <img class="avatar"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                            width="50px" alt="">
+                        <div>
+                            <h3>The New York Times</h3>
+                            <span>5h</span>
+                        </div>
+                    </div>
+
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Natus mollitia iure ipsam, cum enim
+                        maxime ullam reprehenderit rerum amet autem quasi, repellat officiis reiciendis! Illo unde quia
+                        quod fugit mollitia.</p>
+                    <img class="feed_img"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa6UDUDpI1K04LRYbaqqyUjOmER-pztjEjq8jzdxc8dshLwcJsqouxseGk&s=10"
+                        alt="avatar">
+                    <ul class="inter">
+                        <li><a href=""><i class="fa-regular fa-thumbs-up"></i>Like</a></li>
+                        <li><a href=""><i class="fa-solid fa-comment"></i>Comment</a></li>
+                        <li><a href=""><i class="fa-solid fa-share"></i>Share</a></li>
+                    </ul>
+                </div>
+                <div class="single_Post">
+
+                    <div class="info">
+                        <img class="avatar"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                            width="50px" alt="">
+                        <div>
+                            <h3>The New York Times</h3>
+                            <span>5h</span>
+                        </div>
+                    </div>
+
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Natus mollitia iure ipsam, cum enim
+                        maxime ullam reprehenderit rerum amet autem quasi, repellat officiis reiciendis! Illo unde quia
+                        quod fugit mollitia.</p>
+                    <img class="feed_img"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa6UDUDpI1K04LRYbaqqyUjOmER-pztjEjq8jzdxc8dshLwcJsqouxseGk&s=10"
+                        alt="avatar">
+                    <ul class="inter">
+                        <li><a href=""><i class="fa-regular fa-thumbs-up"></i>Like</a></li>
+                        <li><a href=""><i class="fa-solid fa-comment"></i>Comment</a></li>
+                        <li><a href=""><i class="fa-solid fa-share"></i>Share</a></li>
+                    </ul>
+                </div>
+                <div class="single_Post">
+
+                    <div class="info">
+                        <img class="avatar"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                            width="50px" alt="">
+                        <div>
+                            <h3>The New York Times</h3>
+                            <span>5h</span>
+                        </div>
+                    </div>
+
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Natus mollitia iure ipsam, cum enim
+                        maxime ullam reprehenderit rerum amet autem quasi, repellat officiis reiciendis! Illo unde quia
+                        quod fugit mollitia.</p>
+                    <img class="feed_img"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa6UDUDpI1K04LRYbaqqyUjOmER-pztjEjq8jzdxc8dshLwcJsqouxseGk&s=10"
+                        alt="avatar">
+                    <ul class="inter">
+                        <li><a href=""><i class="fa-regular fa-thumbs-up"></i>Like</a></li>
+                        <li><a href=""><i class="fa-solid fa-comment"></i>Comment</a></li>
+                        <li><a href=""><i class="fa-solid fa-share"></i>Share</a></li>
+                    </ul>
+                </div>
+
+
+
 
             </section>
 
             <!-- right sidebar  -->
-            <aside class="right"></aside>
+            <aside class="right">
+
+                <div class="contact">
+                    <div class="info">
+                        <img class="avatar"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                            width="50px" alt="">
+                        <p>The New York Times</p>
+                    </div>
+                    <div class="info">
+                        <img class="avatar"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                            width="50px" alt="">
+                        <p>The New York Times</p>
+                    </div>
+                    <div class="info">
+                        <img class="avatar"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                            width="50px" alt="">
+                        <p>The New York Times</p>
+                    </div>
+                    <div class="info">
+                        <img class="avatar"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                            width="50px" alt="">
+                        <p>The New York Times</p>
+                    </div>
+                    <div class="info">
+                        <img class="avatar"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                            width="50px" alt="">
+                        <p>The New York Times</p>
+                    </div>
+                    <div class="info">
+                        <img class="avatar"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                            width="50px" alt="">
+                        <p>The New York Times</p>
+                    </div>
+                    <div class="info">
+                        <img class="avatar"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRKlwGY6v0sv1uEuoodtr63gC9_50pFKOVk0xDY5IbA&s=10"
+                            width="50px" alt="">
+                        <p>The New York Times</p>
+                    </div>
+
+                </div>
+
+            </aside>
         </div>
 
     </main>

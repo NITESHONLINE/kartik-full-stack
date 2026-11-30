@@ -1,0 +1,113 @@
+@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
+
+
+* {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    background: #f0f2f5;
+}
+a {
+    text-decoration: none; 
+    color: black;
+}
+
+header {
+    height: 70px;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid rgb(239, 235, 235);
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    /* background-color: green; */
+    gap: 1rem;
+}
+
+/* main content starts  */
+.container {
+    display: flex;
+}
+
+.left {
+    width: 20%; 
+    height: calc(100vh - 70px);
+    position: sticky;
+    top: 70px;
+    padding: 1rem;
+}
+
+.feed {
+    /* background-color: brown; */
+    width: 60%;
+}
+
+.right {
+    /* background-color: yellowgreen; */
+    height: calc(100vh - 70px);
+    width: 20%;
+    position: sticky;
+    top: 70px;
+}
+
+
+
+
+/* post  */
+.feed{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.single_Post{
+    width: 600px; 
+    border: 2px solid rgb(246, 244, 244);
+    padding: 1rem;
+    border-radius: 1rem;
+    background: white;
+}
+.feed_img{
+    width:100%;
+}
+.info{
+    display: flex;
+    gap: 1rem;
+    padding: 10px;
+    align-items: center;
+}
+.info:hover{
+    background-color: rgb(213, 209, 209);
+    border-radius: 0.5rem;
+}
+.avatar{
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+
+.inter{
+    justify-content: space-around;
+    padding: 1rem 0;  
+}
+
+
+
+/* right starts  */
+.right{
+    padding: 1rem;
+}
+
+.contact{
+    padding: 1rem;
+    border-radius: 1rem;
+    background-color: white;
+}
