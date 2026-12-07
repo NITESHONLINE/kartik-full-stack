@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            height: 300px;
+            width: 300px;
+            background-color: lightblue;
+        }
+        .minibox{
+            height: 300px;
+            width: 300px;
+            background-color: lightcoral;
+            transition: 1s ease;
+
+            animation-name: rotateBox;
+            animation-duration: 10s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+        img{
+            animation-name: rotateBox;
+            animation-duration: 20s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+            
+        }
+        .minibox:hover{
+            /* transform: rotate(360deg); */
+            /* transform: rotateY(90deg); */
+            
+            /* transform:scale(2); */
+            /* transform:scaleX(2); */
+            /* transform:scaleY(2); */
+
+            /* transform: skew(45deg); */
+            /* transform: skewX(45deg); */
+            /* transform: skewY(45deg); */
+
+            /* transform: translate(150px,150px); */
+            /* transform: translateX(150px); */
+            transform: translateY(150px);
+
+            cursor: pointer;
+        }
+        
+        /* @keyframes rotateBox {
+            100%{
+                transform: rotate(360deg);
+            }
+        } */
+
+    </style>
+</head>
+<body> 
+    <div class="box">
+        <div class="minibox"></div>
+        <img src="https://preview.themewagon.com/restoran/img/hero.png"  alt="">
+    </div> 
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        h1 {
+            text-shadow: 2px 2px 2px red;
+        }
+
+        .box {
+            height: 250px;
+            width: 250px;
+            background-color: lightgreen;
+            /* box-shadow:4px 1px 2px 2px yellowgreen, 12px 8px 2px 2px red, 20px 17px 2px 2px blue, 20px 15px 2px 2px brown; */
+            transition: all 2s;
+
+            /* animation: */
+
+            animation-name: greenBox;
+            animation-duration: 3s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+            /* animation-delay: 2s; */
+
+        }
+
+        /* .box:hover {
+            margin-top: 400px;
+        } */
+
+        /* @keyframes greenBox {
+            from{
+                background-color: aqua;
+            }to{
+                background-color: blue;
+            }
+        } */
+        @keyframes greenBox {
+            0% {
+                background-color: green;
+            }
+
+            25% {
+                background-color: blue;
+                margin-left: 600px;
+                margin-top: 0;
+            }
+
+            50% {
+                margin-top: 600px;
+                margin-left: 600px;
+            }
+            75% {
+                margin-top: 600px;
+                margin-left: 0;
+            }
+
+            100% {
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>बफेटको १५७.५ अर्ब डलर सम्पत्तिको ठूलो हिस्सा परोपकारी काममा जाने</h1>
+
+    <div class="box"></div>
+
+</body>
+
+</html>
