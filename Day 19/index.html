@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- tailwind css cdn  -->
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- <style>
+        .parent{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 0px 50px;
+            gap: 1rem;
+        }
+         .child{
+            width: 300px;
+            border: 2px solid gray;
+            padding: 1rem;
+            border-radius: 1rem;
+         }
+         .child img{
+            width: 100%;
+         }
+
+
+         /* max-width => 0px - 712px => end point */
+         /* min-width => 712px => start point */
+
+/* orientation
+  portrait  => phone devices => height > widht 
+  landscape => laptop devices => width > height 
+*/
+
+         /* @media (max-width:712px) { */
+         /* @media (min-width:712px) { */
+         /* @media (orientation: portrait) { */
+         @media (orientation: landscape) {
+            .child{
+                background-color: lightgreen;
+                /* width: 200px; */
+            }
+            h1{
+                color: red;
+            }
+         }
+        
+    </style> -->
+</head>
+<body>
+
+    <!-- <div class="flex gap-4 flex-wrap justify-center"> -->
+
+    <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4">
+        <div class="w-[300px] rounded-3xl border-2 px-[14px] border-gray-600">
+            <img class="w-full rounded-3xl" src="https://www.mindrisers.com.np/media/static/Images/courses/Cyber-Security_uHzxb7W.png" alt="product_name">
+            <h1 class="text-2xl font-bold text-red-600 shadow-xl">Python with Django</h1>
+            <span>2.5 months</span>
+        </div> 
+        <div class="w-[300px] rounded-3xl border-2 px-[14px] border-gray-600">
+            <img class="w-full rounded-3xl" src="https://www.mindrisers.com.np/media/static/Images/courses/Cyber-Security_uHzxb7W.png" alt="product_name">
+            <h1 class="text-2xl font-bold text-red-600 shadow-xl">Python with Django</h1>
+            <span>2.5 months</span>
+        </div> 
+        <div class="w-[300px] rounded-3xl border-2 px-[14px] border-gray-600">
+            <img class="w-full rounded-3xl" src="https://www.mindrisers.com.np/media/static/Images/courses/Cyber-Security_uHzxb7W.png" alt="product_name">
+            <h1 class="text-2xl font-bold text-red-600 shadow-xl">Python with Django</h1>
+            <span>2.5 months</span>
+        </div> 
+        <div class="w-[300px] rounded-3xl border-2 px-[14px] border-gray-600">
+            <img class="w-full rounded-3xl" src="https://www.mindrisers.com.np/media/static/Images/courses/Cyber-Security_uHzxb7W.png" alt="product_name">
+            <h1 class="text-2xl font-bold text-red-600 shadow-xl">Python with Django</h1>
+            <span>2.5 months</span>
+        </div> 
+        <div class="w-[300px] rounded-3xl border-2 px-[14px] border-gray-600">
+            <img class="w-full rounded-3xl" src="https://www.mindrisers.com.np/media/static/Images/courses/Cyber-Security_uHzxb7W.png" alt="product_name">
+            <h1 class="text-2xl font-bold text-red-600 shadow-xl">Python with Django</h1>
+            <span>2.5 months</span>
+        </div> 
+    </div>
+    
+</body>
+</html>
